@@ -218,10 +218,10 @@ worker 會把每個工作包在 `try/except` 裡。單一工作出任何錯，�
 ## 11. .env 設定
 
 ```
-DISCORD_BOT_TOKEN=...          # 必填，Discord Developer Portal 取得
-DISCORD_CHANNEL_ID=...         # 必填，唯一監聽的頻道 ID
+DISCORD_TOKEN=...              # 必填，Discord Developer Portal 取得
+CHANNEL_ID=...                 # 必填，唯一監聽的頻道 ID
 DATA_DIR=./data                # 選填，Excel 與照片存放處
-CLAUDE_MODEL=sonnet            # 選填
+CLAUDE_MODEL=haiku             # 選填，預設 haiku（便宜、快）；想要更準可改 sonnet
 CLAUDE_TIMEOUT_SEC=120         # 選填，單張照片分析逾時
 EXCEL_RETRY_SEC=5              # 選填，Excel 被鎖住時的重試間隔
 ```

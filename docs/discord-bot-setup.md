@@ -66,10 +66,12 @@ Discord 預設**不讓 bot 看到訊息內容**。沒開這個設定時，bot �
 ## 四、把 token 存進 `.env`（Windows）
 
 1. 打開 **記事本**（開始功能表搜尋「記事本」）。
-2. 輸入以下兩行。`=` 後面貼上你的 token 和第一份文件拿到的頻道 ID，**等號兩邊不要有空白、不要加引號**：
+2. 輸入以下四行（跟專案裡的 `.env.example` 一樣）。前兩行 `=` 後面換成你的 token 和第一份文件拿到的頻道 ID，**等號兩邊不要有空白、不要加引號**；後兩行照抄：
    ```
-   DISCORD_BOT_TOKEN=這裡按Ctrl+V貼上token
-   DISCORD_CHANNEL_ID=這裡貼上頻道ID數字
+   DISCORD_TOKEN=這裡按Ctrl+V貼上token
+   CHANNEL_ID=這裡貼上頻道ID數字
+   CLAUDE_MODEL=haiku
+   DATA_DIR=./data
    ```
 3. 點上方選單 **「檔案」→「另存新檔」**。
 4. 存檔視窗裡：
@@ -143,7 +145,7 @@ Discord 預設**不讓 bot 看到訊息內容**。沒開這個設定時，bot �
 - [ ] 一個 Discord application / bot
 - [ ] **MESSAGE CONTENT INTENT 已打開**並按了 Save Changes
 - [ ] bot token 已經存進 `C:\projects\food-photo-agent\.env`，**沒有貼到其他任何地方**
-- [ ] `.env` 裡也有 `DISCORD_CHANNEL_ID`
+- [ ] `.env` 裡也有 `CHANNEL_ID`
 - [ ] `git status` 看不到 `.env`
 - [ ] bot 已加入你的 Server（成員清單裡有，目前顯示離線）
 
