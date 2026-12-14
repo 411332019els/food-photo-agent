@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# food-photo-agent: DATA_DIR 預設位置（照片、Excel、log、暫存）
+data/
